@@ -75,27 +75,44 @@ Resultados Personalizados: Com a orientação de um dermatologista, é possível
 
 </div>
 `
-
 agendamentos = `<h4>Agendamento</h4>
 <form id="form-agendamento">
   <div class="card">
+
     <label for="nome">Nome:</label>
     <input type="text" id="nome" required>
-  
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
     <label for="dataHora">Data e Hora:</label>
     <input type="datetime-local" id="dataHora" required>
-  
+
     <label for="servico">Serviço:</label>
     <select id="servico">
-      <option value="limpeza">Estrias</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
     </select>
-  
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
     <label for="observacoes">Observações:</label>
     <textarea id="observacoes"></textarea>
-  
+
     <button type="submit">Agendar</button>
+
   </div>
-  </form> `
+</form>`;
+  
+  
 
     video.innerHTML = video_container;
     beneficios.innerHTML = beneficios_tratamento;
@@ -158,23 +175,39 @@ Prevenção de problemas dermatológicos.
 agendamentos = `<h4>Agendamento</h4>
 <form id="form-agendamento">
   <div class="card">
+
     <label for="nome">Nome:</label>
     <input type="text" id="nome" required>
-  
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
     <label for="dataHora">Data e Hora:</label>
     <input type="datetime-local" id="dataHora" required>
-  
+
     <label for="servico">Serviço:</label>
     <select id="servico">
-      <option value="limpeza">Limpeza de pele</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
     </select>
-  
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
     <label for="observacoes">Observações:</label>
     <textarea id="observacoes"></textarea>
-  
+
     <button type="submit">Agendar</button>
+
   </div>
-  </form> `
+</form>`;
 
     video.innerHTML = video_container;
     beneficios.innerHTML = beneficios_tratamento;
@@ -259,23 +292,39 @@ Pacientes com doenças neuromusculares, como miastenia grave.
 agendamentos = `<h4>Agendamento</h4>
 <form id="form-agendamento">
   <div class="card">
+
     <label for="nome">Nome:</label>
     <input type="text" id="nome" required>
-  
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
     <label for="dataHora">Data e Hora:</label>
     <input type="datetime-local" id="dataHora" required>
-  
+
     <label for="servico">Serviço:</label>
     <select id="servico">
-      <option value="limpeza">Botox</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
     </select>
-  
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
     <label for="observacoes">Observações:</label>
     <textarea id="observacoes"></textarea>
-  
+
     <button type="submit">Agendar</button>
+
   </div>
-  </form> `
+</form>`;
 
     video.innerHTML = video_container;
     beneficios.innerHTML = beneficios_tratamento;
@@ -348,23 +397,39 @@ A hidratação e nutrição adequadas são essenciais para o bem-estar físico e
 agendamentos = `<h4>Agendamento</h4>
 <form id="form-agendamento">
   <div class="card">
+
     <label for="nome">Nome:</label>
     <input type="text" id="nome" required>
-  
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
     <label for="dataHora">Data e Hora:</label>
     <input type="datetime-local" id="dataHora" required>
-  
+
     <label for="servico">Serviço:</label>
     <select id="servico">
-      <option value="limpeza">Hidratação</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
     </select>
-  
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
     <label for="observacoes">Observações:</label>
     <textarea id="observacoes"></textarea>
-  
+
     <button type="submit">Agendar</button>
+
   </div>
-  </form> `
+</form>`;
 
     video.innerHTML = video_container;
     beneficios.innerHTML = beneficios_tratamento;
@@ -436,23 +501,39 @@ A manutenção pode ser necessária após o tratamento inicial.
 agendamentos = `<h4>Agendamento</h4>
 <form id="form-agendamento">
   <div class="card">
+
     <label for="nome">Nome:</label>
     <input type="text" id="nome" required>
-  
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
     <label for="dataHora">Data e Hora:</label>
     <input type="datetime-local" id="dataHora" required>
-  
+
     <label for="servico">Serviço:</label>
     <select id="servico">
-      <option value="limpeza">Radiofrequencia</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
     </select>
-  
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
     <label for="observacoes">Observações:</label>
     <textarea id="observacoes"></textarea>
-  
+
     <button type="submit">Agendar</button>
+
   </div>
-  </form> `
+</form>`;
 
     video.innerHTML = video_container;
     beneficios.innerHTML = beneficios_tratamento;
@@ -549,23 +630,39 @@ Indivíduos com doenças cardíacas severas.
 agendamentos = `<h4>Agendamento</h4>
 <form id="form-agendamento">
   <div class="card">
+
     <label for="nome">Nome:</label>
     <input type="text" id="nome" required>
-  
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
     <label for="dataHora">Data e Hora:</label>
     <input type="datetime-local" id="dataHora" required>
-  
+
     <label for="servico">Serviço:</label>
     <select id="servico">
-      <option value="limpeza">Ozonio</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
     </select>
-  
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
     <label for="observacoes">Observações:</label>
     <textarea id="observacoes"></textarea>
-  
+
     <button type="submit">Agendar</button>
+
   </div>
-  </form> `
+</form>`;
 
     video.innerHTML = video_container;
     beneficios.innerHTML = beneficios_tratamento;
@@ -671,26 +768,43 @@ Geralmente, são necessárias 5 a 10 sessões, com intervalos semanais ou quinze
 </div>
 `
 
+
 agendamentos = `<h4>Agendamento</h4>
 <form id="form-agendamento">
   <div class="card">
+
     <label for="nome">Nome:</label>
     <input type="text" id="nome" required>
-  
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
     <label for="dataHora">Data e Hora:</label>
     <input type="datetime-local" id="dataHora" required>
-  
+
     <label for="servico">Serviço:</label>
     <select id="servico">
-      <option value="limpeza">Ledterapia</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
     </select>
-  
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
     <label for="observacoes">Observações:</label>
     <textarea id="observacoes"></textarea>
-  
+
     <button type="submit">Agendar</button>
+
   </div>
-  </form> `
+</form>`;
 
     video.innerHTML = video_container;
     beneficios.innerHTML = beneficios_tratamento;
@@ -809,29 +923,152 @@ Consulte sempre um dermatologista para garantir a segurança e eficácia do proc
 agendamentos = `<h4>Agendamento</h4>
 <form id="form-agendamento">
   <div class="card">
+
     <label for="nome">Nome:</label>
     <input type="text" id="nome" required>
-  
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
     <label for="dataHora">Data e Hora:</label>
     <input type="datetime-local" id="dataHora" required>
-  
+
     <label for="servico">Serviço:</label>
     <select id="servico">
-      <option value="limpeza">Peeling</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
     </select>
-  
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
     <label for="observacoes">Observações:</label>
     <textarea id="observacoes"></textarea>
-  
+
     <button type="submit">Agendar</button>
+
   </div>
-  </form> `
+</form>`;
 
     video.innerHTML = video_container;
     beneficios.innerHTML = beneficios_tratamento;
     agendamento.innerHTML = agendamentos;
 
-} else {
+} 
+
+if (tratamento === 'rejuvenescimento') {
+    titulo = 'Rejuvenescimento Facial';
+    imagemSrc = 'img/rejuvenescimento1.webp'; // Caminho da imagem
+
+    descricao = `<p class="descricao">
+O rejuvenescimento facial reúne diversos tratamentos estéticos que têm como objetivo melhorar a aparência da pele, reduzir rugas e devolver a firmeza e o brilho natural. Veja algumas das principais opções:
+<br><br>
+Botox (Toxina Botulínica): Suaviza linhas de expressão e rugas, especialmente na testa e ao redor dos olhos, proporcionando um aspecto mais jovem.
+<br><br>
+Preenchimento com Ácido Hialurônico: Ajuda a restaurar o volume facial, suavizar sulcos e melhorar o contorno do rosto.
+<br><br>
+Laser Facial: Estimula a produção de colágeno e melhora a textura da pele, reduzindo manchas e sinais de envelhecimento.
+<br><br>
+Microagulhamento: Promove a renovação da pele através da estimulação de colágeno, deixando a pele mais firme e uniforme.
+<br><br>
+Radiofrequência: Aquece as camadas profundas da pele, estimulando colágeno e combatendo a flacidez.
+<br><br>
+Peeling Químico: Remove camadas superficiais da pele, promovendo renovação celular e deixando a pele mais luminosa.
+<br><br>
+LED Terapia: Utiliza luzes específicas para estimular a regeneração celular, reduzir inflamações e melhorar a aparência geral da pele.
+<br><br>
+Bioestimuladores de Colágeno: Tratamentos que estimulam naturalmente a produção de colágeno, melhorando firmeza e elasticidade.
+<br><br>
+Prevenção:
+Hidratação adequada, uso diário de protetor solar e uma boa alimentação são essenciais para manter a pele jovem e saudável.
+</p>`;
+
+    video_container = `<section class="artigo">
+    <article>
+        <h3>Dicas de rejuvenescimento facial</h3>
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/jNvTdEaTxDc" 
+title="YouTube video player" 
+frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+allowfullscreen>
+</iframe>
+    </article>
+</section>`;
+
+    beneficios_tratamento = `
+<div class="tratamento">
+  <div class="texto-tratamento">
+    <p>
+Os tratamentos de rejuvenescimento oferecem diversos benefícios. Veja alguns:
+<br><br>
+Redução de Rugas: Suaviza linhas de expressão e sinais do envelhecimento.
+<br><br>
+Melhora da Firmeza: Estimula o colágeno, deixando a pele mais firme e jovem.
+<br><br>
+Pele Mais Iluminada: Promove renovação celular, deixando a pele com aspecto saudável.
+<br><br>
+Resultados Naturais: Procedimentos modernos garantem aparência rejuvenescida sem perder a naturalidade.
+</p>
+  </div>
+
+  <img src="img/rejuv1.jpg" alt="" class="slide">
+  <img src="img/rejuv2.jpg" alt="" class="slide">
+  <img src="img/rejuv3.jpg" alt="" class="slide">
+</div>
+`;
+
+    agendamentos = `<h4>Agendamento</h4>
+<form id="form-agendamento">
+  <div class="card">
+
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" required>
+
+    <label for="telefone">Telefone / WhatsApp:</label>
+    <input type="tel" id="telefone" required>
+
+    <label for="dataHora">Data e Hora:</label>
+    <input type="datetime-local" id="dataHora" required>
+
+    <label for="servico">Serviço:</label>
+    <select id="servico">
+      <option value="rejuvenescimento">Rejuvenescimento</option>
+      <option value="ledterapia">Ledterapia</option>
+      <option value="limpeza">Limpeza de Pele</option>
+      <option value="botox">Botox</option>
+      <option value="peeling">Peeling</option>
+    </select>
+
+    <label for="status">Status do Agendamento:</label>
+    <select id="status">
+      <option value="pendente">Pendente</option>
+      <option value="confirmado">Confirmado</option>
+      <option value="cancelado">Cancelado</option>
+      <option value="concluido">Concluído</option>
+    </select>
+
+    <label for="observacoes">Observações:</label>
+    <textarea id="observacoes"></textarea>
+
+    <button type="submit">Agendar</button>
+
+  </div>
+</form>`;
+
+    video.innerHTML = video_container;
+    beneficios.innerHTML = beneficios_tratamento;
+    agendamento.innerHTML = agendamentos;
+}
+
+else {
     titulo = 'Tratamento não encontrado';
     descricao = `<p class ='descricao'>    </p>`;
 

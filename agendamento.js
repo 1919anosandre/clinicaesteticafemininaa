@@ -24,37 +24,40 @@ const form = document.getElementById("form-agendamento");
 onAuthStateChanged(auth, (user) => {
     if (!user) {
         alert("Você precisa estar logado para agendar um serviço.");
-        form.style.display = "none"; // Oculta o formulário se o usuário não estiver autenticado
+        form.style.display = "none";
     } else {
-        form.style.display = "block"; // Mostra o formulário se o usuário estiver autenticado
+        form.style.display = "block";
 
-        // Lidar com o envio do formulário
         form.addEventListener("submit", async (e) => {
             e.preventDefault();
 
             const nome = document.getElementById("nome").value.trim();
+            const telefone = document.getElementById("telefone").value.trim();
             const dataHora = document.getElementById("dataHora").value.trim();
             const servico = document.getElementById("servico").value.trim();
+            const status = document.getElementById("status").value.trim();
             const observacoes = document.getElementById("observacoes").value.trim();
 
-            if (!nome || !dataHora || !servico) {
+            if (!nome || !telefone || !dataHora || !servico) {
                 alert("Por favor, preencha todos os campos obrigatórios!");
                 return;
             }
 
             try {
-                // Adiciona o agendamento ao Firestore
                 await addDoc(collection(db, "agendamentos"), {
                     nome,
+                    telefone,
                     dataHora,
                     servico,
+                    status: status || "pendente",
                     observacoes,
-                    criadoPor: user.uid, // Adiciona o ID do usuário autenticado
+                    criadoPor: user.uid,
                     criadoEm: Timestamp.now(),
                 });
 
                 alert("Agendamento realizado com sucesso!");
-                form.reset(); // Limpa o formulário após o envio
+                form.reset();
+
             } catch (error) {
                 console.error("Erro ao salvar agendamento:", error);
                 alert("Erro ao realizar o agendamento. Tente novamente.");
